@@ -53,7 +53,7 @@ In the aim of answering the current Final exam on Docker, I am now basing this c
 
 ### 1 - Clone the current project
 
-use the command : \*\*
+use the command : _git clone git@github.com:BlueSetbyeol/docker_exam.git_
 
 ### 2 - Start Docker
 
